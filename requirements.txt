@@ -1,5 +1,7 @@
 streamlit
-numpy
+gdown
 pandas
+numpy
+tensorflow
 scikit-learn
-joblib
+matplotlib
