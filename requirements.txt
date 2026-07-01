@@ -1,8 +1,6 @@
 streamlit
 gdown
-pandas
+joblib
 numpy
+pandas
 scikit-learn
-matplotlib
-keras
-tensorflow-cpu==2.15.0
